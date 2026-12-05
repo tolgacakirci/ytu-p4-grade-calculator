@@ -34,12 +34,11 @@ Weighted averages are calculated using the assessment weights below (matching `E
 
 ## Project Structure
 
-ytu-p4-grade-calculator/
-├── main.py          # CLI menu loop, tables, and user flow
-├── grade_service.py # Weights, average math, and grades.txt I/O
-├── utils.py         # Input validation and console helpers
-├── grades.txt       # Auto-generated local storage (optional)
-└── README.md        # Project documentation
+- `main.py` — CLI menu loop, formatted tables, and user interaction flow
+- `grade_service.py` — Exam weights, weighted average calculation, and `grades.txt` read/write/reset
+- `utils.py` — Input validation (`get_valid_number`) and console helpers
+- `grades.txt` — Auto-generated local storage file for saved grades (not required in repo)
+- `README.md` — Project documentation
 
 ## Getting Started
 
@@ -50,12 +49,14 @@ ytu-p4-grade-calculator/
 
 ### How to Run
 
-1. Clone or download the repository:
-   git clone https://github.com/tolgacakirci/ytu-p4-grade-calculator.git
-   cd ytu-p4-grade-calculator
+Clone the repository and move into the project directory:
 
-2. Run the application:
-   python main.py
+    git clone https://github.com/tolgacakirci/ytu-p4-grade-calculator.git
+    cd ytu-p4-grade-calculator
+
+Run the application:
+
+    python main.py
 
 `grades.txt` is created or updated automatically when grades are entered or reset.
 
