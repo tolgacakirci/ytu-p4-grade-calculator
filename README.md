@@ -63,4 +63,3 @@ ytu-p4-grade-calculator/
 
 - **No reset confirmation prompt:** Designed for quick, repeated scenario testing where fast resets save time.
 - **Future improvements:** Add automated tests (`unittest` or `pytest`), target-score calculation, or object-oriented refactoring as the codebase grows.
--
