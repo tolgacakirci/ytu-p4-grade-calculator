@@ -35,10 +35,10 @@ Weighted averages are calculated using the assessment weights below (matching `E
 ## Project Structure
 
 ytu-p4-grade-calculator/
-├── main.py          # CLI menu loop, formatted tables, and user interaction flow
-├── grade_service.py # Exam weights, weighted average calculation, and grades.txt read/write/reset
-├── utils.py         # Input validation (get_valid_number) and console helpers
-├── grades.txt       # Auto-generated local storage file for saved grades (not required in repo)
+├── main.py          # CLI menu loop, tables, and user flow
+├── grade_service.py # Weights, average math, and grades.txt I/O
+├── utils.py         # Input validation and console helpers
+├── grades.txt       # Auto-generated local storage (optional)
 └── README.md        # Project documentation
 
 ## Getting Started
