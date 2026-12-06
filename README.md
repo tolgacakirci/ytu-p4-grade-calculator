@@ -8,7 +8,7 @@ Testing different grade scenarios across quizzes, midterms, writing/speaking ass
 
 ## Features
 
-- **Weighted Average Calculation:** Computes the weighted score dynamically using configured YTÜ P4 assessment weights.
+- **Weighted Average Calculation:** Computes the weighted score dynamically using configured YTU P4 assessment weights.
 - **Bulk & Single-Grade Entry:** Enter all grades in sequence or update a single assessment score independently.
 - **Persistent Local Storage (`grades.txt`):** Saves grades across sessions and reloads them safely while skipping empty or malformed lines.
 - **Input Validation:** Checks numeric types and valid score ranges so invalid inputs never crash the program.
