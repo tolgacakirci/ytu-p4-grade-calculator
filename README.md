@@ -1,4 +1,4 @@
-# YTÜ P4 Grade Calculator (CLI)
+# YTU P4 Grade Calculator (CLI)
 
 A modular command-line grade calculation application built in Python for tracking exam scores and computing weighted course averages for the Yıldız Technical University (YTÜ) School of Foreign Languages (YDYO) P4 preparatory program.
 
