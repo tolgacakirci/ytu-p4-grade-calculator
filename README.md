@@ -1,6 +1,6 @@
 # YTU P4 Grade Calculator (CLI)
 
-A modular command-line grade calculation application built in Python for tracking exam scores and computing weighted course averages for the Yıldız Technical University (YTÜ) School of Foreign Languages (YDYO) P4 preparatory program.
+A modular command-line grade calculation application built in Python for tracking exam scores and computing weighted course averages for the Yıldız Technical University (YTU) School of Foreign Languages (SFL) P4 preparatory program.
 
 ## Overview
 
@@ -15,7 +15,7 @@ Testing different grade scenarios across quizzes, midterms, writing/speaking ass
 - **Rapid Reset:** Clears saved grades in one step for fast score-scenario testing.
 - **Modular Structure:** Separates CLI interaction, grade calculation/persistence, and input/console utilities across clean files.
 
-## Grading Weights (YTÜ P4)
+## Grading Weights (YTU P4)
 
 Weighted averages are calculated using the assessment weights below (matching `EXAM_WEIGHTS` in `grade_service.py`):
 
