@@ -44,7 +44,7 @@ Weighted averages are calculated using the assessment weights below (matching `E
 
 ### Requirements
 
-- **Python 3.10+** (uses `match` / `case` in `main.py`).
+- **Python 3.12 or higher.**
 - No external packages required (uses the Python standard library).
 
 ### How to Run
